@@ -458,7 +458,7 @@
 "id": "A-2026-11-14T23:45",
 "kind": "A",
 "created": "2026-11-14T23:45",
-"status": "activa",
+"status": "fallida",
 "steps": [
 {
 "n": 1,
@@ -556,7 +556,7 @@
 {
 "n": 4,
 "created": "2026-11-27T16:43",
-"status": "pendiente",
+"status": "fallado",
 "prob": 0.881,
 "fair": 1.14,
 "legs": [
@@ -569,7 +569,7 @@
 "a": "Alaves",
 "m": "1X",
 "p": 0.945,
-"hit": null
+"hit": false
 },
 {
 "id": "2026-11-28|PSV Eindhoven|Go Ahead Eagles",
@@ -584,7 +584,8 @@
 }
 ]
 }
-]
+],
+"ended": "2026-11-28T23:44"
 },
 {
 "id": "B-2026-11-25T23:43",
@@ -635,6 +636,13 @@
 ]
 }
 ]
+},
+{
+"id": "A-2026-11-28T23:44",
+"kind": "A",
+"created": "2026-11-28T23:44",
+"status": "activa",
+"steps": []
 }
 ]
 }
