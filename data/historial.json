@@ -2050,8 +2050,8 @@
 "m": "1X",
 "p": 0.896,
 "pub": "2026-11-27",
-"res": null,
-"hit": null
+"res": "4-0",
+"hit": true
 },
 {
 "id": "2026-11-29|Roma|Monza",
@@ -2089,8 +2089,8 @@
 "m": "1X",
 "p": 0.924,
 "pub": "2026-11-27",
-"res": null,
-"hit": null
+"res": "2-0",
+"hit": true
 },
 {
 "id": "2026-11-30|Benfica|Famalicao",
