@@ -326,14 +326,14 @@
 "2026-11-29|Fenerbahce|Erzurumspor"
 ],
 "created": "2026-11-29T15:43",
-"frozen": false,
+"frozen": true,
 "kind": "doble"
 },
 "2026-11-30": {
 "legs": [
 "2026-11-30|Benfica|Famalicao"
 ],
-"created": "2026-11-29T15:43",
+"created": "2026-11-29T16:43",
 "frozen": false,
 "kind": "doble"
 },
