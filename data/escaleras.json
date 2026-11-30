@@ -658,7 +658,8 @@
 "h": "Bayern Munich",
 "a": "Slavia Prague",
 "m": "1X",
-"p": 0.982
+"p": 0.982,
+"hit": null
 },
 {
 "id": "2026-12-08|Villarreal|Sabah FK",
@@ -668,7 +669,8 @@
 "h": "Villarreal",
 "a": "Sabah FK",
 "m": "1X",
-"p": 0.886
+"p": 0.886,
+"hit": null
 }
 ]
 }
