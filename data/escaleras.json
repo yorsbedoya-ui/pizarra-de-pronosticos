@@ -596,7 +596,7 @@
 {
 "n": 1,
 "created": "2026-11-27T16:43",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.757,
 "fair": 1.32,
 "legs": [
@@ -620,7 +620,7 @@
 "a": "Erzurumspor",
 "m": "1X",
 "p": 0.907,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-11-29|La Coruna|Barcelona",
