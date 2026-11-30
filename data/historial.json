@@ -2102,8 +2102,8 @@
 "m": "1X",
 "p": 0.926,
 "pub": "2026-11-27",
-"res": null,
-"hit": null
+"res": "4-0",
+"hit": true
 },
 {
 "id": "2026-11-30|Casa Pia|Sp Braga",
@@ -2115,8 +2115,8 @@
 "m": "X2",
 "p": 0.859,
 "pub": "2026-11-27",
-"res": null,
-"hit": null
+"res": "1-1",
+"hit": true
 },
 {
 "id": "2026-11-27|Groningen|Willem II",
