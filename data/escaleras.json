@@ -642,7 +642,37 @@
 "kind": "A",
 "created": "2026-11-28T23:44",
 "status": "activa",
-"steps": []
+"steps": [
+{
+"n": 1,
+"created": "2026-11-30T01:30",
+"status": "pendiente",
+"prob": 0.87,
+"fair": 1.15,
+"legs": [
+{
+"id": "2026-12-08|Bayern Munich|Slavia Prague",
+"liga": "Champions League",
+"date": "2026-12-08",
+"time": "20:00",
+"h": "Bayern Munich",
+"a": "Slavia Prague",
+"m": "1X",
+"p": 0.982
+},
+{
+"id": "2026-12-08|Villarreal|Sabah FK",
+"liga": "Champions League",
+"date": "2026-12-08",
+"time": "17:45",
+"h": "Villarreal",
+"a": "Sabah FK",
+"m": "1X",
+"p": 0.886
+}
+]
+}
+]
 }
 ]
 }

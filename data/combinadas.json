@@ -333,7 +333,7 @@
 "legs": [
 "2026-11-30|Benfica|Famalicao"
 ],
-"created": "2026-11-30T00:43",
+"created": "2026-11-30T01:30",
 "frozen": false,
 "kind": "doble"
 },
@@ -358,5 +358,14 @@
 "created": "2026-11-29T14:43",
 "frozen": true,
 "kind": "larga"
+},
+"2026-12-08": {
+"legs": [
+"2026-12-08|Bayern Munich|Slavia Prague",
+"2026-12-08|Villarreal|Sabah FK"
+],
+"created": "2026-11-30T01:30",
+"frozen": false,
+"kind": "doble"
 }
 }

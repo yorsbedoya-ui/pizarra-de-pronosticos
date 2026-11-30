@@ -2169,5 +2169,31 @@
 "pub": "2026-11-27",
 "res": null,
 "hit": null
+},
+{
+"id": "2026-12-08|Villarreal|Sabah FK",
+"lg": "ucl",
+"liga": "Champions League",
+"date": "2026-12-08",
+"h": "Villarreal",
+"a": "Sabah FK",
+"m": "1X",
+"p": 0.886,
+"pub": "2026-11-30",
+"res": null,
+"hit": null
+},
+{
+"id": "2026-12-08|Bayern Munich|Slavia Prague",
+"lg": "ucl",
+"liga": "Champions League",
+"date": "2026-12-08",
+"h": "Bayern Munich",
+"a": "Slavia Prague",
+"m": "1X",
+"p": 0.982,
+"pub": "2026-11-30",
+"res": null,
+"hit": null
 }
 ]
