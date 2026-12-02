@@ -1,11 +1,11 @@
-E0 desde 2026-11-28: 29 leídos, 140 en total, 121 terminados, 0 días con error
-E1 desde 2026-11-28: 31 leídos, 236 en total, 216 terminados, 0 días con error
-SP1 desde 2026-11-28: 21 leídos, 152 en total, 139 terminados, 0 días con error
-I1 desde 2026-11-28: 19 leídos, 140 en total, 130 terminados, 0 días con error
-D1 desde 2026-11-28: 17 leídos, 108 en total, 99 terminados, 0 días con error
-F1 desde 2026-11-28: 17 leídos, 122 en total, 108 terminados, 0 días con error
-P1 desde 2026-11-28: 17 leídos, 119 en total, 107 terminados, 0 días con error
-N1 desde 2026-11-28: 17 leídos, 135 en total, 126 terminados, 0 días con error
-T1 desde 2026-11-28: 16 leídos, 126 en total, 117 terminados, 0 días con error
+E0 desde 2026-11-29: 26 leídos, 140 en total, 121 terminados, 0 días con error
+E1 desde 2026-11-29: 25 leídos, 240 en total, 216 terminados, 0 días con error
+SP1 desde 2026-11-29: 18 leídos, 153 en total, 139 terminados, 0 días con error
+I1 desde 2026-11-29: 16 leídos, 140 en total, 130 terminados, 0 días con error
+D1 desde 2026-11-29: 12 leídos, 108 en total, 99 terminados, 0 días con error
+F1 desde 2026-11-29: 12 leídos, 122 en total, 108 terminados, 0 días con error
+P1 desde 2026-11-29: 13 leídos, 119 en total, 107 terminados, 0 días con error
+N1 desde 2026-11-29: 14 leídos, 135 en total, 126 terminados, 0 días con error
+T1 desde 2026-11-29: 14 leídos, 126 en total, 117 terminados, 0 días con error
 estadísticas disponibles en ESPN: ['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']
-ligas guardadas: 9 | hora UTC 2026-12-01T23:43+00:00
+ligas guardadas: 9 | hora UTC 2026-12-02T01:42+00:00
