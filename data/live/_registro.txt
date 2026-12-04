@@ -8,4 +8,4 @@ P1 desde 2026-12-01: 10 leídos, 120 en total, 107 terminados, 0 días con error
 N1 desde 2026-12-01: 9 leídos, 135 en total, 126 terminados, 0 días con error
 T1 desde 2026-12-01: 10 leídos, 127 en total, 117 terminados, 0 días con error
 estadísticas disponibles en ESPN: ['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']
-ligas guardadas: 9 | hora UTC 2026-12-04T15:42+00:00
+ligas guardadas: 9 | hora UTC 2026-12-04T16:42+00:00
