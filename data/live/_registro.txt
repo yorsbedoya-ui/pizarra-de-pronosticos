@@ -1,11 +1,11 @@
 E0 desde 2026-12-01: 20 leídos, 140 en total, 130 terminados, 0 días con error
 E1 desde 2026-12-01: 25 leídos, 241 en total, 216 terminados, 0 días con error
 SP1 desde 2026-12-01: 14 leídos, 154 en total, 141 terminados, 0 días con error
-I1 desde 2026-12-01: 11 leídos, 141 en total, 130 terminados, 0 días con error
-D1 desde 2026-12-01: 10 leídos, 109 en total, 99 terminados, 0 días con error
-F1 desde 2026-12-01: 10 leídos, 123 en total, 108 terminados, 0 días con error
+I1 desde 2026-12-01: 11 leídos, 141 en total, 131 terminados, 0 días con error
+D1 desde 2026-12-01: 10 leídos, 109 en total, 100 terminados, 0 días con error
+F1 desde 2026-12-01: 10 leídos, 123 en total, 109 terminados, 0 días con error
 P1 desde 2026-12-01: 10 leídos, 120 en total, 107 terminados, 0 días con error
-N1 desde 2026-12-01: 9 leídos, 135 en total, 126 terminados, 0 días con error
+N1 desde 2026-12-01: 9 leídos, 135 en total, 127 terminados, 0 días con error
 T1 desde 2026-12-01: 10 leídos, 127 en total, 118 terminados, 0 días con error
 estadísticas disponibles en ESPN: ['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']
-ligas guardadas: 9 | hora UTC 2026-12-04T20:42+00:00
+ligas guardadas: 9 | hora UTC 2026-12-04T21:43+00:00
