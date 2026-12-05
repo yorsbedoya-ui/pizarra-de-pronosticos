@@ -2336,8 +2336,8 @@
 "m": "1X",
 "p": 0.929,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "4-1",
+"hit": true
 },
 {
 "id": "2026-12-07|Sevilla|Malaga",
@@ -2375,8 +2375,8 @@
 "m": "1X",
 "p": 0.884,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "0-1",
+"hit": false
 },
 {
 "id": "2026-12-06|Juventus|Udinese",
@@ -2440,8 +2440,8 @@
 "m": "1X",
 "p": 0.885,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "0-1",
+"hit": false
 },
 {
 "id": "2026-12-05|Monaco|Angers",
@@ -2453,8 +2453,8 @@
 "m": "1X",
 "p": 0.906,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "2-1",
+"hit": true
 },
 {
 "id": "2026-12-05|Paris FC|Le Mans",
@@ -2466,8 +2466,8 @@
 "m": "1X",
 "p": 0.852,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "0-0",
+"hit": true
 },
 {
 "id": "2026-12-05|Nacional|Benfica",
