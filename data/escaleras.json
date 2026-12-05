@@ -650,7 +650,8 @@
 "h": "Nacional",
 "a": "Benfica",
 "m": "X2",
-"p": 0.934
+"p": 0.934,
+"hit": null
 },
 {
 "id": "2026-12-05|Barcelona|Celta",
@@ -660,7 +661,8 @@
 "h": "Barcelona",
 "a": "Celta",
 "m": "1X",
-"p": 0.929
+"p": 0.929,
+"hit": null
 },
 {
 "id": "2026-12-05|Willem II|Feyenoord",
@@ -670,7 +672,8 @@
 "h": "Willem II",
 "a": "Feyenoord",
 "m": "X2",
-"p": 0.918
+"p": 0.918,
+"hit": null
 }
 ]
 }
