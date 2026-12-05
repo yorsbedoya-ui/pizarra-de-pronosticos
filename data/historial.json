@@ -2310,8 +2310,8 @@
 "m": "1X",
 "p": 0.871,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "0-2",
+"hit": false
 },
 {
 "id": "2026-12-05|Leeds|Ipswich",
@@ -2323,8 +2323,8 @@
 "m": "1X",
 "p": 0.857,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "2-1",
+"hit": true
 },
 {
 "id": "2026-12-05|Barcelona|Celta",
@@ -2479,8 +2479,8 @@
 "m": "X2",
 "p": 0.934,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "0-4",
+"hit": true
 },
 {
 "id": "2026-12-05|Santa Clara|Porto",
@@ -2505,8 +2505,8 @@
 "m": "X2",
 "p": 0.918,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "1-0",
+"hit": false
 },
 {
 "id": "2026-12-06|Ajax|Utrecht",

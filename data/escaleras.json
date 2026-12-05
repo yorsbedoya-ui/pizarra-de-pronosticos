@@ -591,7 +591,7 @@
 "id": "B-2026-11-25T23:43",
 "kind": "B",
 "created": "2026-11-25T23:43",
-"status": "activa",
+"status": "fallida",
 "steps": [
 {
 "n": 1,
@@ -638,7 +638,7 @@
 {
 "n": 2,
 "created": "2026-12-05T08:42",
-"status": "pendiente",
+"status": "fallado",
 "prob": 0.797,
 "fair": 1.26,
 "legs": [
@@ -651,7 +651,7 @@
 "a": "Benfica",
 "m": "X2",
 "p": 0.934,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-12-05|Barcelona|Celta",
@@ -673,11 +673,12 @@
 "a": "Feyenoord",
 "m": "X2",
 "p": 0.918,
-"hit": null
+"hit": false
 }
 ]
 }
-]
+],
+"ended": "2026-12-05T18:42"
 },
 {
 "id": "A-2026-11-28T23:44",
@@ -713,6 +714,53 @@
 "m": "1X",
 "p": 0.886,
 "hit": null
+}
+]
+}
+]
+},
+{
+"id": "B-2026-12-05T18:42",
+"kind": "B",
+"created": "2026-12-05T18:42",
+"status": "activa",
+"steps": [
+{
+"n": 1,
+"created": "2026-12-05T18:42",
+"status": "pendiente",
+"prob": 0.753,
+"fair": 1.33,
+"legs": [
+{
+"id": "2026-12-06|Milan|Parma",
+"liga": "Serie A",
+"date": "2026-12-06",
+"time": "19:45",
+"h": "Milan",
+"a": "Parma",
+"m": "1X",
+"p": 0.924
+},
+{
+"id": "2026-12-06|Besiktas|Samsunspor",
+"liga": "Süper Lig",
+"date": "2026-12-06",
+"time": "13:00",
+"h": "Besiktas",
+"a": "Samsunspor",
+"m": "1X",
+"p": 0.904
+},
+{
+"id": "2026-12-06|Heerenveen|Cambuur",
+"liga": "Eredivisie",
+"date": "2026-12-06",
+"time": "11:15",
+"h": "Heerenveen",
+"a": "Cambuur",
+"m": "+1.5",
+"p": 0.901
 }
 ]
 }

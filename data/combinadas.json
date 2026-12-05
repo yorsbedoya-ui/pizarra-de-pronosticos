@@ -364,7 +364,7 @@
 "2026-12-08|Bayern Munich|Slavia Prague",
 "2026-12-08|Villarreal|Sabah FK"
 ],
-"created": "2026-12-05T17:42",
+"created": "2026-12-05T18:42",
 "frozen": false,
 "kind": "doble"
 },
@@ -381,19 +381,9 @@
 "2026-12-10|Benfica|OFI Crete",
 "2026-12-10|Hapoel Be'er|Juventus"
 ],
-"created": "2026-12-05T17:42",
+"created": "2026-12-05T18:42",
 "frozen": false,
 "kind": "doble"
-},
-"2026-12-10#larga": {
-"legs": [
-"2026-12-10|Benfica|OFI Crete",
-"2026-12-10|Hapoel Be'er|Juventus",
-"2026-12-10|AFC Bournemouth|Viktoria Plzen"
-],
-"created": "2026-12-05T17:42",
-"frozen": false,
-"kind": "larga"
 },
 "2026-12-05": {
 "legs": [
@@ -409,7 +399,7 @@
 "2026-12-06|Milan|Parma",
 "2026-12-06|Besiktas|Samsunspor"
 ],
-"created": "2026-12-05T17:42",
+"created": "2026-12-05T18:42",
 "frozen": false,
 "kind": "doble"
 },
