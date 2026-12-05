@@ -740,7 +740,8 @@
 "h": "Milan",
 "a": "Parma",
 "m": "1X",
-"p": 0.924
+"p": 0.924,
+"hit": null
 },
 {
 "id": "2026-12-06|Besiktas|Samsunspor",
@@ -750,7 +751,8 @@
 "h": "Besiktas",
 "a": "Samsunspor",
 "m": "1X",
-"p": 0.904
+"p": 0.904,
+"hit": null
 },
 {
 "id": "2026-12-06|Heerenveen|Cambuur",
@@ -760,7 +762,8 @@
 "h": "Heerenveen",
 "a": "Cambuur",
 "m": "+1.5",
-"p": 0.901
+"p": 0.901,
+"hit": null
 }
 ]
 }
