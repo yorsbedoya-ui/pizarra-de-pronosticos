@@ -634,6 +634,45 @@
 "hit": true
 }
 ]
+},
+{
+"n": 2,
+"created": "2026-12-05T08:42",
+"status": "pendiente",
+"prob": 0.797,
+"fair": 1.26,
+"legs": [
+{
+"id": "2026-12-05|Nacional|Benfica",
+"liga": "Primeira Liga",
+"date": "2026-12-05",
+"time": "15:30",
+"h": "Nacional",
+"a": "Benfica",
+"m": "X2",
+"p": 0.934
+},
+{
+"id": "2026-12-05|Barcelona|Celta",
+"liga": "LaLiga",
+"date": "2026-12-05",
+"time": "20:00",
+"h": "Barcelona",
+"a": "Celta",
+"m": "1X",
+"p": 0.929
+},
+{
+"id": "2026-12-05|Willem II|Feyenoord",
+"liga": "Eredivisie",
+"date": "2026-12-05",
+"time": "15:30",
+"h": "Willem II",
+"a": "Feyenoord",
+"m": "X2",
+"p": 0.918
+}
+]
 }
 ]
 },
