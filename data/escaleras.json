@@ -763,7 +763,7 @@
 "a": "Cambuur",
 "m": "+1.5",
 "p": 0.901,
-"hit": null
+"hit": true
 }
 ]
 }
