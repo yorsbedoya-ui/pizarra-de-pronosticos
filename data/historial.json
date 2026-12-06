@@ -2518,8 +2518,8 @@
 "m": "1X",
 "p": 0.872,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "4-0",
+"hit": true
 },
 {
 "id": "2026-12-05|Middlesbrough|Derby",
@@ -2544,8 +2544,8 @@
 "m": "1X",
 "p": 0.904,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "6-2",
+"hit": true
 },
 {
 "id": "2026-12-06|Genclerbirligi|Eyupspor",
@@ -2557,8 +2557,8 @@
 "m": "1X",
 "p": 0.865,
 "pub": "2026-12-05",
-"res": null,
-"hit": null
+"res": "0-0",
+"hit": true
 },
 {
 "id": "2026-12-06|Trabzonspor|Corum",
