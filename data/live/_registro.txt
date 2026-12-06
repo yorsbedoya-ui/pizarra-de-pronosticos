@@ -1,12 +1,11 @@
-E0 desde 2026-12-03: 20 leídos, 149 en total, 139 terminados, 0 días con error
+E0 desde 2026-12-03: 20 leídos, 149 en total, 140 terminados, 0 días con error
 E1 desde 2026-12-03: 36 leídos, 252 en total, 228 terminados, 0 días con error
 SP1 desde 2026-12-03: 20 leídos, 162 en total, 148 terminados, 0 días con error
 I1 desde 2026-12-03: 18 leídos, 148 en total, 136 terminados, 0 días con error
-  fallo https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261209 URLError(ConnectionResetError(104, 'Connection reset by peer'))
-D1 desde 2026-12-03: 18 leídos, 117 en total, 107 terminados, 0 días con error
-F1 desde 2026-12-03: 18 leídos, 131 en total, 115 terminados, 0 días con error
+D1 desde 2026-12-03: 18 leídos, 117 en total, 108 terminados, 0 días con error
+F1 desde 2026-12-03: 18 leídos, 131 en total, 116 terminados, 0 días con error
 P1 desde 2026-12-03: 17 leídos, 127 en total, 113 terminados, 0 días con error
 N1 desde 2026-12-03: 17 leídos, 143 en total, 134 terminados, 0 días con error
-T1 desde 2026-12-03: 17 leídos, 134 en total, 124 terminados, 0 días con error
+T1 desde 2026-12-03: 17 leídos, 134 en total, 125 terminados, 0 días con error
 estadísticas disponibles en ESPN: ['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']
-ligas guardadas: 9 | hora UTC 2026-12-06T17:43+00:00
+ligas guardadas: 9 | hora UTC 2026-12-06T18:42+00:00
