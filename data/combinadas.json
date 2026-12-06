@@ -364,7 +364,7 @@
 "2026-12-08|Bayern Munich|Slavia Prague",
 "2026-12-08|Villarreal|Sabah FK"
 ],
-"created": "2026-12-06T12:44",
+"created": "2026-12-06T13:42",
 "frozen": false,
 "kind": "doble"
 },
@@ -381,7 +381,7 @@
 "2026-12-10|Benfica|OFI Crete",
 "2026-12-10|Hapoel Be'er|Juventus"
 ],
-"created": "2026-12-06T12:44",
+"created": "2026-12-06T13:42",
 "frozen": false,
 "kind": "doble"
 },
@@ -400,7 +400,7 @@
 "2026-12-06|Besiktas|Samsunspor"
 ],
 "created": "2026-12-06T12:44",
-"frozen": false,
+"frozen": true,
 "kind": "doble"
 },
 "2026-12-05#larga": {
