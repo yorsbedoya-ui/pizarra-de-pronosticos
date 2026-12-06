@@ -728,7 +728,7 @@
 {
 "n": 1,
 "created": "2026-12-05T18:42",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.753,
 "fair": 1.33,
 "legs": [
@@ -741,7 +741,7 @@
 "a": "Parma",
 "m": "1X",
 "p": 0.924,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-12-06|Besiktas|Samsunspor",
