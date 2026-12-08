@@ -684,12 +684,12 @@
 "id": "A-2026-11-28T23:44",
 "kind": "A",
 "created": "2026-11-28T23:44",
-"status": "activa",
+"status": "fallida",
 "steps": [
 {
 "n": 1,
 "created": "2026-11-30T01:30",
-"status": "pendiente",
+"status": "fallado",
 "prob": 0.87,
 "fair": 1.15,
 "legs": [
@@ -702,7 +702,7 @@
 "a": "Slavia Prague",
 "m": "1X",
 "p": 0.982,
-"hit": null
+"hit": false
 },
 {
 "id": "2026-12-08|Villarreal|Sabah FK",
@@ -717,7 +717,8 @@
 }
 ]
 }
-]
+],
+"ended": "2026-12-08T23:43"
 },
 {
 "id": "B-2026-12-05T18:42",
@@ -764,6 +765,43 @@
 "m": "+1.5",
 "p": 0.901,
 "hit": true
+}
+]
+}
+]
+},
+{
+"id": "A-2026-12-08T23:43",
+"kind": "A",
+"created": "2026-12-08T23:43",
+"status": "activa",
+"steps": [
+{
+"n": 1,
+"created": "2026-12-08T23:43",
+"status": "pendiente",
+"prob": 0.843,
+"fair": 1.19,
+"legs": [
+{
+"id": "2026-12-10|Benfica|OFI Crete",
+"liga": "Europa League",
+"date": "2026-12-10",
+"time": "20:00",
+"h": "Benfica",
+"a": "OFI Crete",
+"m": "1X",
+"p": 0.931
+},
+{
+"id": "2026-12-10|Hapoel Be'er|Juventus",
+"liga": "Europa League",
+"date": "2026-12-10",
+"time": "17:45",
+"h": "Hapoel Be'er",
+"a": "Juventus",
+"m": "X2",
+"p": 0.905
 }
 ]
 }

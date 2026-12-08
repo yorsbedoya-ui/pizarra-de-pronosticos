@@ -2193,8 +2193,8 @@
 "m": "1X",
 "p": 0.982,
 "pub": "2026-11-30",
-"res": null,
-"hit": null
+"res": "3-5",
+"hit": false
 },
 {
 "id": "2026-12-02|Liverpool|Sunderland",
@@ -2583,8 +2583,8 @@
 "m": "1X",
 "p": 0.859,
 "pub": "2026-12-08",
-"res": null,
-"hit": null
+"res": "3-3",
+"hit": true
 },
 {
 "id": "2026-12-08|Viking FK|Feyenoord Rotterdam",
