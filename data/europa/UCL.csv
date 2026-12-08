@@ -594,13 +594,13 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 25/11/2026,21:00,league-phase,Sporting CP,Manchester United,2,2,FT,4,2,11,7,50.8,49.2,3,2
 08/12/2026,18:45,league-phase,Viking FK,Feyenoord Rotterdam,3,2,FT,8,6,22,21,42.3,57.7,4,5
 08/12/2026,18:45,league-phase,Villarreal,Sabah FK,4,2,FT,10,6,25,14,60.3,39.7,7,3
-08/12/2026,21:00,league-phase,AEK Athens,Galatasaray,1,0,LIVE,2,2,5,9,40.8,59.2,3,3
-08/12/2026,21:00,league-phase,AS Roma,Sporting CP,0,0,LIVE,0,1,2,7,56.9,43.1,2,1
-08/12/2026,21:00,league-phase,Aston Villa,Paris Saint-Germain,1,0,LIVE,4,0,9,6,40,60,0,3
-08/12/2026,21:00,league-phase,Barcelona,Manchester City,1,0,LIVE,3,2,9,2,58.5,41.5,3,2
-08/12/2026,21:00,league-phase,Bayern Munich,Slavia Prague,1,2,LIVE,4,2,10,3,70.5,29.5,4,1
-08/12/2026,21:00,league-phase,Manchester United,RB Leipzig,1,0,LIVE,3,3,3,12,54.6,45.4,0,4
-08/12/2026,21:00,league-phase,Napoli,Club Brugge,1,1,LIVE,2,3,6,9,41.1,58.9,1,4
+08/12/2026,21:00,league-phase,AEK Athens,Galatasaray,2,3,LIVE,3,6,10,19,45.9,54.1,4,4
+08/12/2026,21:00,league-phase,AS Roma,Sporting CP,0,0,LIVE,2,3,10,11,55.6,44.4,4,4
+08/12/2026,21:00,league-phase,Aston Villa,Paris Saint-Germain,1,0,LIVE,7,0,19,12,34.7,65.3,5,5
+08/12/2026,21:00,league-phase,Barcelona,Manchester City,2,1,LIVE,6,4,16,6,59.2,40.8,5,3
+08/12/2026,21:00,league-phase,Bayern Munich,Slavia Prague,3,5,LIVE,9,5,21,6,69.6,30.4,10,1
+08/12/2026,21:00,league-phase,Manchester United,RB Leipzig,1,1,LIVE,4,6,5,26,50.8,49.2,0,4
+08/12/2026,21:00,league-phase,Napoli,Club Brugge,2,1,LIVE,4,7,13,18,43.1,56.9,4,5
 09/12/2026,18:45,league-phase,Real Betis,Como,,,NS,,,,,,,,
 09/12/2026,18:45,league-phase,Slovan Bratislava,Shakhtar Donetsk,,,NS,,,,,,,,
 09/12/2026,21:00,league-phase,Arsenal,Real Madrid,,,NS,,,,,,,,
