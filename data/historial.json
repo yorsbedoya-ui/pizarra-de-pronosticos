@@ -2572,5 +2572,31 @@
 "pub": "2026-12-05",
 "res": "3-0",
 "hit": true
+},
+{
+"id": "2026-12-08|Birmingham|Watford",
+"lg": "en.2",
+"liga": "Championship",
+"date": "2026-12-08",
+"h": "Birmingham",
+"a": "Watford",
+"m": "1X",
+"p": 0.859,
+"pub": "2026-12-08",
+"res": null,
+"hit": null
+},
+{
+"id": "2026-12-08|Viking FK|Feyenoord Rotterdam",
+"lg": "ucl",
+"liga": "Champions League",
+"date": "2026-12-08",
+"h": "Viking FK",
+"a": "Feyenoord Rotterdam",
+"m": "1X",
+"p": 0.85,
+"pub": "2026-12-08",
+"res": null,
+"hit": null
 }
 ]
