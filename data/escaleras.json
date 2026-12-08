@@ -791,7 +791,8 @@
 "h": "Benfica",
 "a": "OFI Crete",
 "m": "1X",
-"p": 0.931
+"p": 0.931,
+"hit": null
 },
 {
 "id": "2026-12-10|Hapoel Be'er|Juventus",
@@ -801,7 +802,8 @@
 "h": "Hapoel Be'er",
 "a": "Juventus",
 "m": "X2",
-"p": 0.905
+"p": 0.905,
+"hit": null
 }
 ]
 }
