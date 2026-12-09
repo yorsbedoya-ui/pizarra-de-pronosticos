@@ -601,8 +601,8 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 08/12/2026,21:00,league-phase,Bayern Munich,Slavia Prague,3,5,FT,9,5,23,7,71.4,28.6,13,1
 08/12/2026,21:00,league-phase,Manchester United,RB Leipzig,1,1,FT,5,7,8,28,51.4,48.6,2,5
 08/12/2026,21:00,league-phase,Napoli,Club Brugge,2,1,FT,7,7,18,19,42.9,57.1,4,6
-09/12/2026,18:45,league-phase,Real Betis,Como,,,NS,0,0,0,0,0,0,0,0
-09/12/2026,18:45,league-phase,Slovan Bratislava,Shakhtar Donetsk,,,NS,0,0,0,0,0,0,0,0
+09/12/2026,18:45,league-phase,Real Betis,Como,0,0,LIVE,0,0,4,4,42.8,57.2,1,1
+09/12/2026,18:45,league-phase,Slovan Bratislava,Shakhtar Donetsk,0,1,LIVE,0,4,2,14,27.2,72.8,1,1
 09/12/2026,21:00,league-phase,Arsenal,Real Madrid,,,NS,,,,,,,,
 09/12/2026,21:00,league-phase,Borussia Dortmund,Internazionale,,,NS,,,,,,,,
 09/12/2026,21:00,league-phase,LASK Linz,Fenerbahce,,,NS,,,,,,,,
