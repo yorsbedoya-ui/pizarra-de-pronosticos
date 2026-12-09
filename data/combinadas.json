@@ -381,7 +381,7 @@
 "2026-12-10|Benfica|OFI Crete",
 "2026-12-10|Hapoel Be'er|Juventus"
 ],
-"created": "2026-12-09T00:29",
+"created": "2026-12-09T02:43",
 "frozen": false,
 "kind": "doble"
 },
@@ -413,6 +413,27 @@
 ],
 "created": "2026-12-05T11:42",
 "frozen": true,
+"kind": "larga"
+},
+"2026-12-17": {
+"legs": [
+"2026-12-17|AS Monaco|Lincoln Red Imps",
+"2026-12-17|Ajax Amsterdam|Getafe"
+],
+"created": "2026-12-09T02:43",
+"frozen": false,
+"kind": "doble"
+},
+"2026-12-17#larga": {
+"legs": [
+"2026-12-17|AS Monaco|Lincoln Red Imps",
+"2026-12-17|Ajax Amsterdam|Getafe",
+"2026-12-17|FC Twente|Kairat Almaty",
+"2026-12-17|FC Midtjylland|Hajduk Split",
+"2026-12-17|FC Nordsjælland|KuPS Kuopio"
+],
+"created": "2026-12-09T02:43",
+"frozen": false,
 "kind": "larga"
 }
 }
