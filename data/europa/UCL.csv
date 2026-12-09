@@ -603,10 +603,10 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 08/12/2026,21:00,league-phase,Napoli,Club Brugge,2,1,FT,7,7,18,19,42.9,57.1,4,6
 09/12/2026,18:45,league-phase,Real Betis,Como,0,0,FT,0,3,10,14,43.5,56.5,6,5
 09/12/2026,18:45,league-phase,Slovan Bratislava,Shakhtar Donetsk,0,3,FT,1,7,8,20,30.6,69.4,3,4
-09/12/2026,21:00,league-phase,Arsenal,Real Madrid,2,4,LIVE,3,5,12,10,47.2,52.8,7,3
-09/12/2026,21:00,league-phase,Borussia Dortmund,Internazionale,1,1,LIVE,3,4,7,10,57.6,42.4,3,6
-09/12/2026,21:00,league-phase,LASK Linz,Fenerbahce,2,2,LIVE,6,5,16,23,44.7,55.3,2,5
-09/12/2026,21:00,league-phase,Lens,Bodo/Glimt,4,0,LIVE,7,1,14,7,51.6,48.4,3,5
-09/12/2026,21:00,league-phase,Liverpool,FC Porto,1,1,LIVE,7,1,21,10,57.1,42.9,8,2
-09/12/2026,21:00,league-phase,PSV Eindhoven,Atlético Madrid,0,1,LIVE,1,4,4,11,51.9,48.1,1,2
-09/12/2026,21:00,league-phase,VfB Stuttgart,Lille,0,1,LIVE,0,5,11,12,55.8,44.2,8,3
+09/12/2026,21:00,league-phase,Arsenal,Real Madrid,2,4,FT,3,6,17,11,50.1,49.9,9,4
+09/12/2026,21:00,league-phase,Borussia Dortmund,Internazionale,2,1,FT,5,4,9,11,57.4,42.6,4,6
+09/12/2026,21:00,league-phase,LASK Linz,Fenerbahce,2,2,FT,6,5,16,23,45.1,54.9,2,6
+09/12/2026,21:00,league-phase,Lens,Bodo/Glimt,4,0,FT,7,2,14,12,50,50,3,6
+09/12/2026,21:00,league-phase,Liverpool,FC Porto,1,2,FT,7,3,21,14,58.8,41.2,8,3
+09/12/2026,21:00,league-phase,PSV Eindhoven,Atlético Madrid,1,1,FT,2,5,9,15,53.2,46.8,3,4
+09/12/2026,21:00,league-phase,VfB Stuttgart,Lille,0,1,FT,0,5,12,13,56.1,43.9,9,3
