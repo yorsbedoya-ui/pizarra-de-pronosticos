@@ -519,16 +519,16 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 26/11/2026,21:00,league-phase,Inter D'Escaldes,F.C. København,2,0,FT,2,2,4,5,70,30,1,5
 26/11/2026,21:00,league-phase,KAA Gent,Red Star Belgrade,1,1,FT,3,3,10,25,29,71,3,10
 26/11/2026,21:00,league-phase,SC Freiburg,FC Twente,2,1,FT,4,5,15,10,42.5,57.5,2,2
-10/12/2026,16:30,league-phase,Kairat Almaty,Universitatea Craiova,0,2,LIVE,0,2,6,6,62.8,37.2,3,2
-10/12/2026,18:45,league-phase,F.C. København,FC Lugano,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Getafe,Inter D'Escaldes,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Iberia 1999,Red Star Belgrade,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,KuPS Kuopio,CSKA Sofia,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Lincoln Red Imps,FC Midtjylland,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Riga FC,Atalanta,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,SC Freiburg,Panathinaikos,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,SK Brann,Braga,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Trabzonspor,Jablonec,,,NS,,,,,,,,
+10/12/2026,16:30,league-phase,Kairat Almaty,Universitatea Craiova,0,3,FT,0,3,13,10,63.7,36.3,4,3
+10/12/2026,18:45,league-phase,F.C. København,FC Lugano,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Getafe,Inter D'Escaldes,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Iberia 1999,Red Star Belgrade,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,KuPS Kuopio,CSKA Sofia,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Lincoln Red Imps,FC Midtjylland,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Riga FC,Atalanta,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,SC Freiburg,Panathinaikos,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,SK Brann,Braga,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Trabzonspor,Jablonec,,,NS,0,0,0,0,0,0,0,0
 10/12/2026,21:00,league-phase,AGF,FC Twente,,,NS,,,,,,,,
 10/12/2026,21:00,league-phase,Brighton & Hove Albion,AS Monaco,,,NS,,,,,,,,
 10/12/2026,21:00,league-phase,Egnatia,Kauno Zalgiris,,,NS,,,,,,,,

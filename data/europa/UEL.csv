@@ -609,15 +609,15 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 26/11/2026,21:00,league-phase,Sunderland,Jagiellonia Bialystok,1,1,FT,7,5,16,12,50.1,49.9,8,3
 26/11/2026,21:00,league-phase,Torreense,Celtic,1,2,FT,3,6,11,14,38.2,61.8,3,7
 26/11/2026,21:00,league-phase,TSG Hoffenheim,SK Sturm Graz,3,1,FT,7,6,24,12,61.6,38.4,10,4
-10/12/2026,18:45,league-phase,Anderlecht,TSG Hoffenheim,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Ararat-Armenia,NEC Nijmegen,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,AZ Alkmaar,SK Sturm Graz,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Hapoel Be'er,Juventus,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Jagiellonia Bialystok,Crystal Palace,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Marseille,Celta Vigo,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,NK Celje,Olympiacos,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Omonia Nicosia,Celtic,,,NS,,,,,,,,
-10/12/2026,18:45,league-phase,Stade Rennais,Dinamo Zagreb,,,NS,,,,,,,,
+10/12/2026,18:45,league-phase,Anderlecht,TSG Hoffenheim,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Ararat-Armenia,NEC Nijmegen,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,AZ Alkmaar,SK Sturm Graz,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Hapoel Be'er,Juventus,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Jagiellonia Bialystok,Crystal Palace,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Marseille,Celta Vigo,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,NK Celje,Olympiacos,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Omonia Nicosia,Celtic,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Stade Rennais,Dinamo Zagreb,,,NS,0,0,0,0,0,0,0,0
 10/12/2026,21:00,league-phase,AC Milan,Sunderland,,,NS,,,,,,,,
 10/12/2026,21:00,league-phase,AFC Bournemouth,Viktoria Plzen,,,NS,,,,,,,,
 10/12/2026,21:00,league-phase,Bayer Leverkusen,Besiktas,,,NS,,,,,,,,
