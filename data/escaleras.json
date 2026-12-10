@@ -822,7 +822,8 @@
 "h": "AS Monaco",
 "a": "Lincoln Red Imps",
 "m": "1X",
-"p": 0.954
+"p": 0.954,
+"hit": null
 },
 {
 "id": "2026-12-17|FC Midtjylland|Hajduk Split",
@@ -832,7 +833,8 @@
 "h": "FC Midtjylland",
 "a": "Hajduk Split",
 "m": "1X",
-"p": 0.912
+"p": 0.912,
+"hit": null
 }
 ]
 }
