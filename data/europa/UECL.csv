@@ -520,23 +520,23 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 26/11/2026,21:00,league-phase,KAA Gent,Red Star Belgrade,1,1,FT,3,3,10,25,29,71,3,10
 26/11/2026,21:00,league-phase,SC Freiburg,FC Twente,2,1,FT,4,5,15,10,42.5,57.5,2,2
 10/12/2026,16:30,league-phase,Kairat Almaty,Universitatea Craiova,0,3,FT,0,3,13,10,63.7,36.3,4,3
-10/12/2026,18:45,league-phase,F.C. København,FC Lugano,1,1,LIVE,2,2,5,6,45.7,54.3,1,1
-10/12/2026,18:45,league-phase,Getafe,Inter D'Escaldes,0,1,LIVE,5,2,20,5,61.3,38.7,5,0
-10/12/2026,18:45,league-phase,Iberia 1999,Red Star Belgrade,0,0,LIVE,0,4,1,15,25.9,74.1,0,5
-10/12/2026,18:45,league-phase,KuPS Kuopio,CSKA Sofia,0,1,LIVE,1,4,3,16,42.8,57.2,0,3
-10/12/2026,18:45,league-phase,Lincoln Red Imps,FC Midtjylland,0,1,LIVE,0,5,1,10,45.4,54.6,1,5
-10/12/2026,18:45,league-phase,Riga FC,Atalanta,0,2,LIVE,2,4,7,4,66.3,33.7,1,1
-10/12/2026,18:45,league-phase,SC Freiburg,Panathinaikos,0,1,LIVE,1,1,3,10,47.1,52.9,0,3
-10/12/2026,18:45,league-phase,SK Brann,Braga,0,0,LIVE,0,1,0,3,56.6,43.4,0,3
-10/12/2026,18:45,league-phase,Trabzonspor,Jablonec,1,0,LIVE,7,1,15,4,69.2,30.8,7,1
-10/12/2026,21:00,league-phase,AGF,FC Twente,,,NS,,,,,,,,
-10/12/2026,21:00,league-phase,Brighton & Hove Albion,AS Monaco,,,NS,,,,,,,,
-10/12/2026,21:00,league-phase,Egnatia,Kauno Zalgiris,,,NS,,,,,,,,
-10/12/2026,21:00,league-phase,FC Thun,KAA Gent,,,NS,,,,,,,,
-10/12/2026,21:00,league-phase,Hajduk Split,FC Nordsjælland,,,NS,,,,,,,,
-10/12/2026,21:00,league-phase,Heart of Midlothian,Borac Banja Luka,,,NS,,,,,,,,
-10/12/2026,21:00,league-phase,Mjällby AIF,Pafos,,,NS,,,,,,,,
-10/12/2026,21:00,league-phase,Sint-Truidense,Ajax Amsterdam,,,NS,,,,,,,,
+10/12/2026,18:45,league-phase,F.C. København,FC Lugano,1,1,FT,6,3,17,10,50.5,49.5,4,3
+10/12/2026,18:45,league-phase,Getafe,Inter D'Escaldes,4,1,FT,17,4,40,9,58,42,8,3
+10/12/2026,18:45,league-phase,Iberia 1999,Red Star Belgrade,0,1,FT,0,8,6,25,31.1,68.9,1,8
+10/12/2026,18:45,league-phase,KuPS Kuopio,CSKA Sofia,0,1,FT,2,5,7,20,44.7,55.3,2,8
+10/12/2026,18:45,league-phase,Lincoln Red Imps,FC Midtjylland,0,4,FT,1,9,6,19,47.9,52.1,1,8
+10/12/2026,18:45,league-phase,Riga FC,Atalanta,1,6,FT,6,10,18,18,60.7,39.3,3,5
+10/12/2026,18:45,league-phase,SC Freiburg,Panathinaikos,2,1,FT,3,2,10,13,55,45,1,4
+10/12/2026,18:45,league-phase,SK Brann,Braga,1,0,FT,1,3,7,10,52.5,47.5,3,9
+10/12/2026,18:45,league-phase,Trabzonspor,Jablonec,2,0,FT,10,2,21,10,65.8,34.2,10,3
+10/12/2026,21:00,league-phase,AGF,FC Twente,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,21:00,league-phase,Brighton & Hove Albion,AS Monaco,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,21:00,league-phase,Egnatia,Kauno Zalgiris,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,21:00,league-phase,FC Thun,KAA Gent,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,21:00,league-phase,Hajduk Split,FC Nordsjælland,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,21:00,league-phase,Heart of Midlothian,Borac Banja Luka,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,21:00,league-phase,Mjällby AIF,Pafos,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,21:00,league-phase,Sint-Truidense,Ajax Amsterdam,,,NS,0,0,0,0,0,0,0,0
 17/12/2026,21:00,league-phase,Ajax Amsterdam,Getafe,,,NS,,,,,,,,
 17/12/2026,21:00,league-phase,AS Monaco,Lincoln Red Imps,,,NS,,,,,,,,
 17/12/2026,21:00,league-phase,Atalanta,Mjällby AIF,,,NS,,,,,,,,
