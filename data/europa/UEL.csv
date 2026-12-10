@@ -609,15 +609,15 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 26/11/2026,21:00,league-phase,Sunderland,Jagiellonia Bialystok,1,1,FT,7,5,16,12,50.1,49.9,8,3
 26/11/2026,21:00,league-phase,Torreense,Celtic,1,2,FT,3,6,11,14,38.2,61.8,3,7
 26/11/2026,21:00,league-phase,TSG Hoffenheim,SK Sturm Graz,3,1,FT,7,6,24,12,61.6,38.4,10,4
-10/12/2026,18:45,league-phase,Anderlecht,TSG Hoffenheim,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,Ararat-Armenia,NEC Nijmegen,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,AZ Alkmaar,SK Sturm Graz,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,Hapoel Be'er,Juventus,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,Jagiellonia Bialystok,Crystal Palace,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,Marseille,Celta Vigo,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,NK Celje,Olympiacos,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,Omonia Nicosia,Celtic,,,NS,0,0,0,0,0,0,0,0
-10/12/2026,18:45,league-phase,Stade Rennais,Dinamo Zagreb,,,NS,0,0,0,0,0,0,0,0
+10/12/2026,18:45,league-phase,Anderlecht,TSG Hoffenheim,0,3,LIVE,0,6,6,15,40.7,59.3,1,3
+10/12/2026,18:45,league-phase,Ararat-Armenia,NEC Nijmegen,2,1,LIVE,3,3,4,8,36.7,63.3,1,3
+10/12/2026,18:45,league-phase,AZ Alkmaar,SK Sturm Graz,0,0,LIVE,2,2,11,4,66.4,33.6,5,2
+10/12/2026,18:45,league-phase,Hapoel Be'er,Juventus,0,3,LIVE,0,5,3,12,53.5,46.5,6,2
+10/12/2026,18:45,league-phase,Jagiellonia Bialystok,Crystal Palace,2,1,LIVE,2,1,7,4,48.1,51.9,2,2
+10/12/2026,18:45,league-phase,Marseille,Celta Vigo,0,0,LIVE,1,2,5,3,57.5,42.5,0,2
+10/12/2026,18:45,league-phase,NK Celje,Olympiacos,1,0,LIVE,1,5,3,13,51.5,48.5,0,3
+10/12/2026,18:45,league-phase,Omonia Nicosia,Celtic,2,1,LIVE,6,5,11,12,51.1,48.9,3,6
+10/12/2026,18:45,league-phase,Stade Rennais,Dinamo Zagreb,0,1,LIVE,4,4,9,8,62.5,37.5,2,1
 10/12/2026,21:00,league-phase,AC Milan,Sunderland,,,NS,,,,,,,,
 10/12/2026,21:00,league-phase,AFC Bournemouth,Viktoria Plzen,,,NS,,,,,,,,
 10/12/2026,21:00,league-phase,Bayer Leverkusen,Besiktas,,,NS,,,,,,,,
