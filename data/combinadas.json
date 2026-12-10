@@ -420,7 +420,7 @@
 "2026-12-17|AS Monaco|Lincoln Red Imps",
 "2026-12-17|FC Twente|Kairat Almaty"
 ],
-"created": "2026-12-10T19:43",
+"created": "2026-12-10T20:42",
 "frozen": false,
 "kind": "doble"
 },
@@ -428,11 +428,11 @@
 "legs": [
 "2026-12-17|AS Monaco|Lincoln Red Imps",
 "2026-12-17|FC Twente|Kairat Almaty",
-"2026-12-17|Ajax Amsterdam|Getafe",
 "2026-12-17|FC Midtjylland|Hajduk Split",
-"2026-12-17|FC Nordsjælland|KuPS Kuopio"
+"2026-12-17|FC Nordsjælland|KuPS Kuopio",
+"2026-12-17|Ajax Amsterdam|Getafe"
 ],
-"created": "2026-12-10T19:43",
+"created": "2026-12-10T20:42",
 "frozen": false,
 "kind": "larga"
 }

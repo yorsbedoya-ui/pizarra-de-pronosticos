@@ -2232,8 +2232,8 @@
 "m": "X2",
 "p": 0.902,
 "pub": "2026-12-02",
-"res": null,
-"hit": null
+"res": "1-5",
+"hit": true
 },
 {
 "id": "2026-12-10|AC Milan|Sunderland",
@@ -2284,8 +2284,8 @@
 "m": "X2",
 "p": 0.857,
 "pub": "2026-12-02",
-"res": null,
-"hit": null
+"res": "0-4",
+"hit": true
 },
 {
 "id": "2026-12-10|Trabzonspor|Jablonec",
@@ -2297,8 +2297,8 @@
 "m": "1X",
 "p": 0.869,
 "pub": "2026-12-02",
-"res": null,
-"hit": null
+"res": "2-0",
+"hit": true
 },
 {
 "id": "2026-12-05|Bournemouth|Hull",

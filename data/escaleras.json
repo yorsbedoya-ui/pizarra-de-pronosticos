@@ -803,7 +803,7 @@
 "a": "Juventus",
 "m": "X2",
 "p": 0.905,
-"hit": null
+"hit": true
 }
 ]
 }
