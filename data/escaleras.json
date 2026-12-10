@@ -779,7 +779,7 @@
 {
 "n": 1,
 "created": "2026-12-08T23:43",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.843,
 "fair": 1.19,
 "legs": [
@@ -792,7 +792,7 @@
 "a": "OFI Crete",
 "m": "1X",
 "p": 0.931,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-12-10|Hapoel Be'er|Juventus",
@@ -804,6 +804,35 @@
 "m": "X2",
 "p": 0.905,
 "hit": true
+}
+]
+},
+{
+"n": 2,
+"created": "2026-12-10T23:43",
+"status": "pendiente",
+"prob": 0.87,
+"fair": 1.15,
+"legs": [
+{
+"id": "2026-12-17|AS Monaco|Lincoln Red Imps",
+"liga": "Conference League",
+"date": "2026-12-17",
+"time": "20:00",
+"h": "AS Monaco",
+"a": "Lincoln Red Imps",
+"m": "1X",
+"p": 0.954
+},
+{
+"id": "2026-12-17|FC Midtjylland|Hajduk Split",
+"liga": "Conference League",
+"date": "2026-12-17",
+"time": "20:00",
+"h": "FC Midtjylland",
+"a": "Hajduk Split",
+"m": "1X",
+"p": 0.912
 }
 ]
 }

@@ -2245,8 +2245,8 @@
 "m": "1X",
 "p": 0.857,
 "pub": "2026-12-02",
-"res": null,
-"hit": null
+"res": "3-0",
+"hit": true
 },
 {
 "id": "2026-12-10|AFC Bournemouth|Viktoria Plzen",
@@ -2258,8 +2258,8 @@
 "m": "1X",
 "p": 0.882,
 "pub": "2026-12-02",
-"res": null,
-"hit": null
+"res": "2-3",
+"hit": false
 },
 {
 "id": "2026-12-10|Benfica|OFI Crete",
@@ -2271,8 +2271,8 @@
 "m": "1X",
 "p": 0.934,
 "pub": "2026-12-02",
-"res": null,
-"hit": null
+"res": "6-1",
+"hit": true
 },
 {
 "id": "2026-12-10|Lincoln Red Imps|FC Midtjylland",
