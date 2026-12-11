@@ -767,6 +767,45 @@
 "hit": true
 }
 ]
+},
+{
+"n": 2,
+"created": "2026-12-11T23:43",
+"status": "pendiente",
+"prob": 0.833,
+"fair": 1.2,
+"legs": [
+{
+"id": "2026-12-13|Real Madrid|Osasuna",
+"liga": "LaLiga",
+"date": "2026-12-13",
+"time": "20:00",
+"h": "Real Madrid",
+"a": "Osasuna",
+"m": "1X",
+"p": 0.942
+},
+{
+"id": "2026-12-13|PSV Eindhoven|Telstar",
+"liga": "Eredivisie",
+"date": "2026-12-13",
+"time": "11:15",
+"h": "PSV Eindhoven",
+"a": "Telstar",
+"m": "1X",
+"p": 0.941
+},
+{
+"id": "2026-12-13|Porto|Estrela",
+"liga": "Primeira Liga",
+"date": "2026-12-13",
+"time": "20:30",
+"h": "Porto",
+"a": "Estrela",
+"m": "1X",
+"p": 0.94
+}
+]
 }
 ]
 },
