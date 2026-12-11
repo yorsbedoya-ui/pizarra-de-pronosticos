@@ -783,7 +783,8 @@
 "h": "Real Madrid",
 "a": "Osasuna",
 "m": "1X",
-"p": 0.942
+"p": 0.942,
+"hit": null
 },
 {
 "id": "2026-12-13|PSV Eindhoven|Telstar",
@@ -793,7 +794,8 @@
 "h": "PSV Eindhoven",
 "a": "Telstar",
 "m": "1X",
-"p": 0.941
+"p": 0.941,
+"hit": null
 },
 {
 "id": "2026-12-13|Porto|Estrela",
@@ -803,7 +805,8 @@
 "h": "Porto",
 "a": "Estrela",
 "m": "1X",
-"p": 0.94
+"p": 0.94,
+"hit": null
 }
 ]
 }
