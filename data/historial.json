@@ -2869,8 +2869,8 @@
 "m": "1X",
 "p": 0.857,
 "pub": "2026-12-11",
-"res": null,
-"hit": null
+"res": "2-0",
+"hit": true
 },
 {
 "id": "2026-12-12|Wolves|Millwall",
@@ -2882,8 +2882,8 @@
 "m": "1X",
 "p": 0.853,
 "pub": "2026-12-11",
-"res": null,
-"hit": null
+"res": "1-1",
+"hit": true
 },
 {
 "id": "2026-12-12|Eyupspor|Galatasaray",
