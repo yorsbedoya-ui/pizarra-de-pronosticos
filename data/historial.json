@@ -2791,8 +2791,8 @@
 "m": "1X",
 "p": 0.851,
 "pub": "2026-12-11",
-"res": null,
-"hit": null
+"res": "2-0",
+"hit": true
 },
 {
 "id": "2026-12-13|Porto|Estrela",
@@ -2895,7 +2895,7 @@
 "m": "X2",
 "p": 0.935,
 "pub": "2026-12-11",
-"res": null,
-"hit": null
+"res": "0-4",
+"hit": true
 }
 ]
