@@ -771,7 +771,7 @@
 {
 "n": 2,
 "created": "2026-12-11T23:43",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.833,
 "fair": 1.2,
 "legs": [
@@ -784,7 +784,7 @@
 "a": "Osasuna",
 "m": "1X",
 "p": 0.942,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-12-13|PSV Eindhoven|Telstar",
@@ -806,7 +806,7 @@
 "a": "Estrela",
 "m": "1X",
 "p": 0.94,
-"hit": null
+"hit": true
 }
 ]
 }

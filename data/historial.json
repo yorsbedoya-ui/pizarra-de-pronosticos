@@ -2739,8 +2739,8 @@
 "m": "1X",
 "p": 0.942,
 "pub": "2026-12-11",
-"res": null,
-"hit": null
+"res": "5-0",
+"hit": true
 },
 {
 "id": "2026-12-13|Inter|Torino",
@@ -2804,8 +2804,8 @@
 "m": "1X",
 "p": 0.94,
 "pub": "2026-12-11",
-"res": null,
-"hit": null
+"res": "3-2",
+"hit": true
 },
 {
 "id": "2026-12-14|Benfica|Sp Braga",
