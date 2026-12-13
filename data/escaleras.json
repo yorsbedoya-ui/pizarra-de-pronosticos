@@ -795,7 +795,7 @@
 "a": "Telstar",
 "m": "1X",
 "p": 0.941,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-12-13|Porto|Estrela",
