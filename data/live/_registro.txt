@@ -1,4 +1,3 @@
-  fallo https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212 URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))
 E0 desde 2026-12-12: 20 leídos, 160 en total, 150 terminados, 0 días con error
 E1 desde 2026-12-12: 23 leídos, 264 en total, 252 terminados, 0 días con error
 SP1 desde 2026-12-12: 19 leídos, 173 en total, 162 terminados, 0 días con error
@@ -9,4 +8,4 @@ P1 desde 2026-12-12: 17 leídos, 137 en total, 125 terminados, 0 días con error
 N1 desde 2026-12-12: 17 leídos, 152 en total, 142 terminados, 0 días con error
 T1 desde 2026-12-12: 17 leídos, 144 en total, 135 terminados, 0 días con error
 estadísticas disponibles en ESPN: ['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']
-ligas guardadas: 9 | hora UTC 2026-12-15T15:43+00:00
+ligas guardadas: 9 | hora UTC 2026-12-15T16:42+00:00
