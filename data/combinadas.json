@@ -421,7 +421,7 @@
 "2026-12-17|FC Midtjylland|Hajduk Split"
 ],
 "created": "2026-12-17T19:43",
-"frozen": false,
+"frozen": true,
 "kind": "doble"
 },
 "2026-12-17#larga": {
@@ -433,7 +433,7 @@
 "2026-12-17|Kauno Zalgiris|SC Freiburg"
 ],
 "created": "2026-12-17T19:43",
-"frozen": false,
+"frozen": true,
 "kind": "larga"
 },
 "2026-12-12": {
