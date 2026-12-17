@@ -2609,8 +2609,8 @@
 "m": "1X",
 "p": 0.899,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "1-2",
+"hit": false
 },
 {
 "id": "2026-12-17|AS Monaco|Lincoln Red Imps",
@@ -2622,8 +2622,8 @@
 "m": "1X",
 "p": 0.948,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "6-0",
+"hit": true
 },
 {
 "id": "2026-12-17|Atalanta|Mjällby AIF",
@@ -2635,8 +2635,8 @@
 "m": "1X",
 "p": 0.86,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "4-0",
+"hit": true
 },
 {
 "id": "2026-12-17|Braga|Egnatia",
@@ -2648,8 +2648,8 @@
 "m": "1X",
 "p": 0.854,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "4-2",
+"hit": true
 },
 {
 "id": "2026-12-17|FC Midtjylland|Hajduk Split",
@@ -2661,8 +2661,8 @@
 "m": "1X",
 "p": 0.888,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "0-0",
+"hit": true
 },
 {
 "id": "2026-12-17|FC Nordsjælland|KuPS Kuopio",
@@ -2674,8 +2674,8 @@
 "m": "1X",
 "p": 0.88,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "5-1",
+"hit": true
 },
 {
 "id": "2026-12-17|FC Twente|Kairat Almaty",
@@ -2687,8 +2687,8 @@
 "m": "1X",
 "p": 0.897,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "1-0",
+"hit": true
 },
 {
 "id": "2026-12-17|Kauno Zalgiris|SC Freiburg",
@@ -2700,8 +2700,8 @@
 "m": "X2",
 "p": 0.868,
 "pub": "2026-12-09",
-"res": null,
-"hit": null
+"res": "0-3",
+"hit": true
 },
 {
 "id": "2026-12-12|Malaga|Barcelona",

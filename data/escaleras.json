@@ -852,7 +852,7 @@
 {
 "n": 2,
 "created": "2026-12-10T23:43",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.87,
 "fair": 1.15,
 "legs": [
@@ -865,7 +865,7 @@
 "a": "Lincoln Red Imps",
 "m": "1X",
 "p": 0.954,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-12-17|FC Midtjylland|Hajduk Split",
@@ -876,7 +876,7 @@
 "a": "Hajduk Split",
 "m": "1X",
 "p": 0.912,
-"hit": null
+"hit": true
 }
 ]
 }
