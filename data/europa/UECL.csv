@@ -537,21 +537,21 @@ Date,Time,Round,HomeTeam,AwayTeam,FTHG,FTAG,Status,HST,AST,HS,AS,HPoss,APoss,HC,
 10/12/2026,21:00,league-phase,Heart of Midlothian,Borac Banja Luka,1,0,FT,6,4,19,15,58.5,41.5,7,3
 10/12/2026,21:00,league-phase,Mjällby AIF,Pafos,0,1,FT,2,2,17,15,59.5,40.5,5,6
 10/12/2026,21:00,league-phase,Sint-Truidense,Ajax Amsterdam,2,0,FT,6,4,15,15,42.2,57.8,2,2
-17/12/2026,21:00,league-phase,Ajax Amsterdam,Getafe,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,AS Monaco,Lincoln Red Imps,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Atalanta,Mjällby AIF,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Borac Banja Luka,Riga FC,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Braga,Egnatia,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,CSKA Sofia,FC Thun,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,FC Lugano,Sint-Truidense,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,FC Midtjylland,Hajduk Split,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,FC Nordsjælland,KuPS Kuopio,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,FC Twente,Kairat Almaty,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Inter D'Escaldes,AGF,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Jablonec,Iberia 1999,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,KAA Gent,SK Brann,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Kauno Zalgiris,SC Freiburg,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Pafos,Heart of Midlothian,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Panathinaikos,Brighton & Hove Albion,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Red Star Belgrade,Trabzonspor,,,NS,,,,,,,,
-17/12/2026,21:00,league-phase,Universitatea Craiova,F.C. København,,,NS,,,,,,,,
+17/12/2026,21:00,league-phase,Ajax Amsterdam,Getafe,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,AS Monaco,Lincoln Red Imps,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Atalanta,Mjällby AIF,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Borac Banja Luka,Riga FC,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Braga,Egnatia,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,CSKA Sofia,FC Thun,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,FC Lugano,Sint-Truidense,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,FC Midtjylland,Hajduk Split,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,FC Nordsjælland,KuPS Kuopio,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,FC Twente,Kairat Almaty,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Inter D'Escaldes,AGF,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Jablonec,Iberia 1999,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,KAA Gent,SK Brann,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Kauno Zalgiris,SC Freiburg,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Pafos,Heart of Midlothian,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Panathinaikos,Brighton & Hove Albion,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Red Star Belgrade,Trabzonspor,,,NS,0,0,0,0,0,0,0,0
+17/12/2026,21:00,league-phase,Universitatea Craiova,F.C. København,,,NS,0,0,0,0,0,0,0,0
