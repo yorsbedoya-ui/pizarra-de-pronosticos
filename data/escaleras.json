@@ -809,6 +809,45 @@
 "hit": true
 }
 ]
+},
+{
+"n": 3,
+"created": "2026-12-19T07:55",
+"status": "pendiente",
+"prob": 0.775,
+"fair": 1.29,
+"legs": [
+{
+"id": "2026-12-20|PSV Eindhoven|Zwolle",
+"liga": "Eredivisie",
+"date": "2026-12-20",
+"time": "19:00",
+"h": "PSV Eindhoven",
+"a": "Zwolle",
+"m": "1X",
+"p": 0.934
+},
+{
+"id": "2026-12-20|Cambuur|Groningen",
+"liga": "Eredivisie",
+"date": "2026-12-20",
+"time": "13:30",
+"h": "Cambuur",
+"a": "Groningen",
+"m": "+1.5",
+"p": 0.913
+},
+{
+"id": "2026-12-20|La Coruna|Real Madrid",
+"liga": "LaLiga",
+"date": "2026-12-20",
+"time": "20:00",
+"h": "La Coruna",
+"a": "Real Madrid",
+"m": "X2",
+"p": 0.909
+}
+]
 }
 ]
 },
@@ -877,6 +916,35 @@
 "m": "1X",
 "p": 0.912,
 "hit": true
+}
+]
+},
+{
+"n": 3,
+"created": "2026-12-19T07:55",
+"status": "pendiente",
+"prob": 0.857,
+"fair": 1.17,
+"legs": [
+{
+"id": "2026-12-19|Barcelona|Sociedad",
+"liga": "LaLiga",
+"date": "2026-12-19",
+"time": "20:00",
+"h": "Barcelona",
+"a": "Sociedad",
+"m": "1X",
+"p": 0.935
+},
+{
+"id": "2026-12-19|Galatasaray|Alanyaspor",
+"liga": "Süper Lig",
+"date": "2026-12-19",
+"time": "16:00",
+"h": "Galatasaray",
+"a": "Alanyaspor",
+"m": "1X",
+"p": 0.917
 }
 ]
 }

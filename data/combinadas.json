@@ -465,5 +465,52 @@
 "created": "2026-12-13T10:43",
 "frozen": true,
 "kind": "larga"
+},
+"2026-12-19": {
+"legs": [
+"2026-12-19|Barcelona|Sociedad",
+"2026-12-19|Galatasaray|Alanyaspor"
+],
+"created": "2026-12-19T07:55",
+"frozen": false,
+"kind": "doble"
+},
+"2026-12-20": {
+"legs": [
+"2026-12-20|PSV Eindhoven|Zwolle",
+"2026-12-20|La Coruna|Real Madrid"
+],
+"created": "2026-12-19T07:55",
+"frozen": false,
+"kind": "doble"
+},
+"2026-12-21": {
+"legs": [
+"2026-12-21|Rio Ave|Benfica"
+],
+"created": "2026-12-19T07:55",
+"frozen": false,
+"kind": "doble"
+},
+"2026-12-19#larga": {
+"legs": [
+"2026-12-19|Barcelona|Sociedad",
+"2026-12-19|Galatasaray|Alanyaspor",
+"2026-12-19|Man City|Hull",
+"2026-12-19|Konyaspor|Eyupspor"
+],
+"created": "2026-12-19T07:55",
+"frozen": false,
+"kind": "larga"
+},
+"2026-12-20#larga": {
+"legs": [
+"2026-12-20|PSV Eindhoven|Zwolle",
+"2026-12-20|La Coruna|Real Madrid",
+"2026-12-20|Brighton|Ipswich"
+],
+"created": "2026-12-19T07:55",
+"frozen": false,
+"kind": "larga"
 }
 }
