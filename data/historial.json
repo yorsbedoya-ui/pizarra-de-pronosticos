@@ -2908,8 +2908,8 @@
 "m": "1X",
 "p": 0.871,
 "pub": "2026-12-19",
-"res": null,
-"hit": null
+"res": "1-1",
+"hit": true
 },
 {
 "id": "2026-12-19|Man City|Hull",
@@ -2921,8 +2921,8 @@
 "m": "1X",
 "p": 0.902,
 "pub": "2026-12-19",
-"res": null,
-"hit": null
+"res": "2-1",
+"hit": true
 },
 {
 "id": "2026-12-20|Brighton|Ipswich",
@@ -3025,8 +3025,8 @@
 "m": "1X",
 "p": 0.865,
 "pub": "2026-12-19",
-"res": null,
-"hit": null
+"res": "1-0",
+"hit": true
 },
 {
 "id": "2026-12-19|Konyaspor|Eyupspor",
