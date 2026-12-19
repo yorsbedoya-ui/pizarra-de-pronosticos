@@ -825,7 +825,8 @@
 "h": "PSV Eindhoven",
 "a": "Zwolle",
 "m": "1X",
-"p": 0.934
+"p": 0.934,
+"hit": null
 },
 {
 "id": "2026-12-20|Cambuur|Groningen",
@@ -835,7 +836,8 @@
 "h": "Cambuur",
 "a": "Groningen",
 "m": "+1.5",
-"p": 0.913
+"p": 0.913,
+"hit": null
 },
 {
 "id": "2026-12-20|La Coruna|Real Madrid",
@@ -845,7 +847,8 @@
 "h": "La Coruna",
 "a": "Real Madrid",
 "m": "X2",
-"p": 0.909
+"p": 0.909,
+"hit": null
 }
 ]
 }
@@ -934,7 +937,8 @@
 "h": "Barcelona",
 "a": "Sociedad",
 "m": "1X",
-"p": 0.935
+"p": 0.935,
+"hit": null
 },
 {
 "id": "2026-12-19|Galatasaray|Alanyaspor",
@@ -944,7 +948,8 @@
 "h": "Galatasaray",
 "a": "Alanyaspor",
 "m": "1X",
-"p": 0.917
+"p": 0.917,
+"hit": null
 }
 ]
 }
