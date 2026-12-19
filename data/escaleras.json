@@ -925,7 +925,7 @@
 {
 "n": 3,
 "created": "2026-12-19T07:55",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.857,
 "fair": 1.17,
 "legs": [
@@ -938,7 +938,7 @@
 "a": "Sociedad",
 "m": "1X",
 "p": 0.935,
-"hit": null
+"hit": true
 },
 {
 "id": "2026-12-19|Galatasaray|Alanyaspor",
