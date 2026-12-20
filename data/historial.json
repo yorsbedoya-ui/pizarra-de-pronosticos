@@ -2947,8 +2947,8 @@
 "m": "1X",
 "p": 0.868,
 "pub": "2026-12-19",
-"res": null,
-"hit": null
+"res": "3-2",
+"hit": true
 },
 {
 "id": "2026-12-19|Barcelona|Sociedad",
@@ -3064,7 +3064,7 @@
 "m": "1X",
 "p": 0.858,
 "pub": "2026-12-19",
-"res": null,
-"hit": null
+"res": "3-0",
+"hit": true
 }
 ]
