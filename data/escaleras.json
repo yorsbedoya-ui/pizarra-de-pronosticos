@@ -813,7 +813,7 @@
 {
 "n": 3,
 "created": "2026-12-19T07:55",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.775,
 "fair": 1.29,
 "legs": [
@@ -848,7 +848,7 @@
 "a": "Real Madrid",
 "m": "X2",
 "p": 0.909,
-"hit": null
+"hit": true
 }
 ]
 }
