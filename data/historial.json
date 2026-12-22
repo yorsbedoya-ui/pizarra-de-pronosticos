@@ -3066,5 +3066,31 @@
 "pub": "2026-12-19",
 "res": "3-0",
 "hit": true
+},
+{
+"id": "2026-12-22|Sp Braga|Academico Viseu",
+"lg": "pt.1",
+"liga": "Primeira Liga",
+"date": "2026-12-22",
+"h": "Sp Braga",
+"a": "Academico Viseu",
+"m": "1X",
+"p": 0.856,
+"pub": "2026-12-22",
+"res": null,
+"hit": null
+},
+{
+"id": "2026-12-22|Sp Lisbon|Estoril",
+"lg": "pt.1",
+"liga": "Primeira Liga",
+"date": "2026-12-22",
+"h": "Sp Lisbon",
+"a": "Estoril",
+"m": "1X",
+"p": 0.925,
+"pub": "2026-12-22",
+"res": null,
+"hit": null
 }
 ]

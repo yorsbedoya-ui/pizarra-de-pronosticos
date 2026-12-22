@@ -512,5 +512,13 @@
 "created": "2026-12-20T13:43",
 "frozen": true,
 "kind": "larga"
+},
+"2026-12-22": {
+"legs": [
+"2026-12-22|Sp Lisbon|Estoril"
+],
+"created": "2026-12-22T13:43",
+"frozen": false,
+"kind": "doble"
 }
 }
