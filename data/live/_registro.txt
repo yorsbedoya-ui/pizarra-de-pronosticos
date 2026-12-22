@@ -4,8 +4,11 @@ SP1 desde 2026-12-19: 10 leídos, 173 en total, 172 terminados, 0 días con erro
 I1 desde 2026-12-19: 8 leídos, 160 en total, 160 terminados, 0 días con error
 D1 desde 2026-12-19: 8 leídos, 126 en total, 126 terminados, 0 días con error
 F1 desde 2026-12-19: 0 leídos, 131 en total, 126 terminados, 0 días con error
-P1 desde 2026-12-19: 15 leídos, 143 en total, 133 terminados, 0 días con error
+  fallo https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261226 URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)'))
+P1 desde 2026-12-19: 15 leídos, 143 en total, 134 terminados, 0 días con error
+  fallo https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261226 URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)'))
+  fallo https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261228 URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)'))
 N1 desde 2026-12-19: 8 leídos, 152 en total, 151 terminados, 0 días con error
 T1 desde 2026-12-19: 7 leídos, 144 en total, 144 terminados, 0 días con error
 estadísticas disponibles en ESPN: ['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']
-ligas guardadas: 9 | hora UTC 2026-12-22T22:42+00:00
+ligas guardadas: 9 | hora UTC 2026-12-22T23:42+00:00
