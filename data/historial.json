@@ -3092,5 +3092,31 @@
 "pub": "2026-12-22",
 "res": "3-1",
 "hit": true
+},
+{
+"id": "2026-12-27|Crystal Palace|Arsenal",
+"lg": "en.1",
+"liga": "Premier League",
+"date": "2026-12-27",
+"h": "Crystal Palace",
+"a": "Arsenal",
+"m": "X2",
+"p": 0.86,
+"pub": "2026-12-25",
+"res": null,
+"hit": null
+},
+{
+"id": "2026-12-28|Porto|Nacional",
+"lg": "pt.1",
+"liga": "Primeira Liga",
+"date": "2026-12-28",
+"h": "Porto",
+"a": "Nacional",
+"m": "1X",
+"p": 0.954,
+"pub": "2026-12-25",
+"res": null,
+"hit": null
 }
 ]
