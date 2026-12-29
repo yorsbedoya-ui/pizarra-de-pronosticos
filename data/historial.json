@@ -3142,8 +3142,8 @@
 "m": "1X",
 "p": 0.86,
 "pub": "2026-12-29",
-"res": null,
-"hit": null
+"res": "3-2",
+"hit": true
 },
 {
 "id": "2026-12-29|West Brom|Preston",
@@ -3155,7 +3155,7 @@
 "m": "1X",
 "p": 0.862,
 "pub": "2026-12-29",
-"res": null,
-"hit": null
+"res": "0-6",
+"hit": false
 }
 ]
