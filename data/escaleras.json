@@ -1041,7 +1041,8 @@
 "h": "Liverpool",
 "a": "Coventry",
 "m": "1X",
-"p": 0.909
+"p": 0.909,
+"hit": null
 },
 {
 "id": "2027-01-02|Sp Lisbon|Santa Clara",
@@ -1051,7 +1052,8 @@
 "h": "Sp Lisbon",
 "a": "Santa Clara",
 "m": "1X",
-"p": 0.888
+"p": 0.888,
+"hit": null
 }
 ]
 }
