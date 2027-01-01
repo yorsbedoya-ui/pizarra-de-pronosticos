@@ -851,6 +851,45 @@
 "hit": true
 }
 ]
+},
+{
+"n": 4,
+"created": "2027-01-01T14:43",
+"status": "pendiente",
+"prob": 0.8,
+"fair": 1.25,
+"legs": [
+{
+"id": "2027-01-02|Arsenal|Ipswich",
+"liga": "Premier League",
+"date": "2027-01-02",
+"time": "15:00",
+"h": "Arsenal",
+"a": "Ipswich",
+"m": "1X",
+"p": 0.934
+},
+{
+"id": "2027-01-02|Espanol|Barcelona",
+"liga": "LaLiga",
+"date": "2027-01-02",
+"time": "20:00",
+"h": "Espanol",
+"a": "Barcelona",
+"m": "X2",
+"p": 0.926
+},
+{
+"id": "2027-01-02|Roma|Frosinone",
+"liga": "Serie A",
+"date": "2027-01-02",
+"time": "17:00",
+"h": "Roma",
+"a": "Frosinone",
+"m": "+1.5",
+"p": 0.925
+}
+]
 }
 ]
 },
@@ -950,6 +989,35 @@
 "m": "1X",
 "p": 0.917,
 "hit": true
+}
+]
+},
+{
+"n": 4,
+"created": "2027-01-01T14:43",
+"status": "pendiente",
+"prob": 0.8,
+"fair": 1.25,
+"legs": [
+{
+"id": "2027-01-01|Middlesbrough|Preston",
+"liga": "Championship",
+"date": "2027-01-01",
+"time": "15:00",
+"h": "Middlesbrough",
+"a": "Preston",
+"m": "1X",
+"p": 0.895
+},
+{
+"id": "2027-01-01|Southampton|Cardiff",
+"liga": "Championship",
+"date": "2027-01-01",
+"time": "15:00",
+"h": "Southampton",
+"a": "Cardiff",
+"m": "+1.5",
+"p": 0.894
 }
 ]
 }

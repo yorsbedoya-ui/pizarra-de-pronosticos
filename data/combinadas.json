@@ -528,5 +528,53 @@
 "created": "2026-12-28T20:43",
 "frozen": true,
 "kind": "doble"
+},
+"2027-01-01": {
+"legs": [
+"2027-01-01|Middlesbrough|Preston"
+],
+"created": "2027-01-01T14:43",
+"frozen": false,
+"kind": "doble"
+},
+"2027-01-02": {
+"legs": [
+"2027-01-02|Arsenal|Ipswich",
+"2027-01-02|Espanol|Barcelona"
+],
+"created": "2027-01-01T14:43",
+"frozen": false,
+"kind": "doble"
+},
+"2027-01-03": {
+"legs": [
+"2027-01-03|Real Madrid|Getafe",
+"2027-01-03|Inter|Sassuolo"
+],
+"created": "2027-01-01T14:43",
+"frozen": false,
+"kind": "doble"
+},
+"2027-01-02#larga": {
+"legs": [
+"2027-01-02|Arsenal|Ipswich",
+"2027-01-02|Espanol|Barcelona",
+"2027-01-02|Liverpool|Coventry",
+"2027-01-02|Sp Lisbon|Santa Clara"
+],
+"created": "2027-01-01T14:43",
+"frozen": false,
+"kind": "larga"
+},
+"2027-01-03#larga": {
+"legs": [
+"2027-01-03|Real Madrid|Getafe",
+"2027-01-03|Inter|Sassuolo",
+"2027-01-03|Como|Lecce",
+"2027-01-03|Paris FC|Le Havre"
+],
+"created": "2027-01-01T14:43",
+"frozen": false,
+"kind": "larga"
 }
 }
