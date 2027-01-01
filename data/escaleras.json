@@ -998,7 +998,7 @@
 {
 "n": 4,
 "created": "2027-01-01T14:43",
-"status": "pendiente",
+"status": "acertado",
 "prob": 0.8,
 "fair": 1.25,
 "legs": [
@@ -1011,7 +1011,7 @@
 "a": "Preston",
 "m": "1X",
 "p": 0.895,
-"hit": null
+"hit": true
 },
 {
 "id": "2027-01-01|Southampton|Cardiff",
@@ -1022,7 +1022,36 @@
 "a": "Cardiff",
 "m": "+1.5",
 "p": 0.894,
-"hit": null
+"hit": true
+}
+]
+},
+{
+"n": 5,
+"created": "2027-01-01T18:43",
+"status": "pendiente",
+"prob": 0.807,
+"fair": 1.24,
+"legs": [
+{
+"id": "2027-01-02|Liverpool|Coventry",
+"liga": "Premier League",
+"date": "2027-01-02",
+"time": "15:00",
+"h": "Liverpool",
+"a": "Coventry",
+"m": "1X",
+"p": 0.909
+},
+{
+"id": "2027-01-02|Sp Lisbon|Santa Clara",
+"liga": "Primeira Liga",
+"date": "2027-01-02",
+"time": "20:30",
+"h": "Sp Lisbon",
+"a": "Santa Clara",
+"m": "1X",
+"p": 0.888
 }
 ]
 }
