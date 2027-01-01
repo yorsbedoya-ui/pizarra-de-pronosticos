@@ -542,7 +542,7 @@
 "2027-01-02|Arsenal|Ipswich",
 "2027-01-02|Espanol|Barcelona"
 ],
-"created": "2027-01-01T23:43",
+"created": "2027-01-02T00:43",
 "frozen": false,
 "kind": "doble"
 },
@@ -551,7 +551,7 @@
 "2027-01-03|Real Madrid|Getafe",
 "2027-01-03|Inter|Sassuolo"
 ],
-"created": "2027-01-01T23:43",
+"created": "2027-01-02T00:43",
 "frozen": false,
 "kind": "doble"
 },
@@ -562,7 +562,7 @@
 "2027-01-02|Liverpool|Coventry",
 "2027-01-02|Sp Lisbon|Santa Clara"
 ],
-"created": "2027-01-01T23:43",
+"created": "2027-01-02T00:43",
 "frozen": false,
 "kind": "larga"
 },
@@ -573,7 +573,7 @@
 "2027-01-03|Como|Lecce",
 "2027-01-03|Paris FC|Le Havre"
 ],
-"created": "2027-01-01T23:43",
+"created": "2027-01-02T00:43",
 "frozen": false,
 "kind": "larga"
 }
