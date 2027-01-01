@@ -867,7 +867,8 @@
 "h": "Arsenal",
 "a": "Ipswich",
 "m": "1X",
-"p": 0.934
+"p": 0.934,
+"hit": null
 },
 {
 "id": "2027-01-02|Espanol|Barcelona",
@@ -877,7 +878,8 @@
 "h": "Espanol",
 "a": "Barcelona",
 "m": "X2",
-"p": 0.926
+"p": 0.926,
+"hit": null
 },
 {
 "id": "2027-01-02|Roma|Frosinone",
@@ -887,7 +889,8 @@
 "h": "Roma",
 "a": "Frosinone",
 "m": "+1.5",
-"p": 0.925
+"p": 0.925,
+"hit": null
 }
 ]
 }
@@ -1007,7 +1010,8 @@
 "h": "Middlesbrough",
 "a": "Preston",
 "m": "1X",
-"p": 0.895
+"p": 0.895,
+"hit": null
 },
 {
 "id": "2027-01-01|Southampton|Cardiff",
@@ -1017,7 +1021,8 @@
 "h": "Southampton",
 "a": "Cardiff",
 "m": "+1.5",
-"p": 0.894
+"p": 0.894,
+"hit": null
 }
 ]
 }
